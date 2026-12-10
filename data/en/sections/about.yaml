@@ -8,19 +8,21 @@ section:
 designation: "C++ Developer and Reverse Engineer."
 
 summary: >
-  I am a C++ developer focused on systems programming, with experience 
-  building mods for "Halo: The Master Chief Collection", specifically Halo Reach. 
-  These mods are primarily based on DLL proxy inyection, function hooking via 
-  MinHook, and reverse engineering using Cheat Engine, x64dbg and Ghidra. I've also 
-  worked on gametyping with ReachVariantTool, a tool that uses a very similar 
-  language to Megalo, which allows to create custom gametypes for Halo Reach that
-  are compatible with consoles. Previously, I worked with C# and Unity while 
+  I am a C++ developer focused on systems programming and reverse engineering,
+  building mods for "Halo: The Master Chief Collection" (Halo Reach). My work is
+  based on DLL proxy injection, function hooking via MinHook, and reverse
+  engineering with Cheat Engine, x64dbg and Ghidra. For the past year I have
+  built my projects with AI coding agents (LLMs): I own the architecture,
+  set priorities, write the specs, review the generated code, and test every
+  feature in-game.
+  I've also scripted custom gametypes with ReachVariantTool, which uses a
+  language very close to Megalo. Previously, I worked with C# and Unity while
   studying video game design at Instituto Profesional Arcos.
 
 socialLinks:
 - name: Email
   icon: "fas fa-envelope"
-  url: "julian.abaroa.c@gmail.com"
+  url: "mailto:julian.abaroa.c@gmail.com"
 
 - name: Github
   icon: "fab fa-github"

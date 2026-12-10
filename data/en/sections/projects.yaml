@@ -9,29 +9,41 @@ projects:
   - name: Artemis-MCC
     logo: 
     role: Author
-    timeline: "Apr 2026 - Present"
+    timeline: "Apr 2026 - Present (WIP)"
     repo: https://github.com/JulianAbaroa/Artemis-MCC
     summary: >
-      Artemis-MCC aims to train an AI agent for combat in Halo Reach (MCC).
-      However, the  bulk of the project is the extraction, reinterpretation, 
-      and delivery of real-time game data: from reading object and player
-      tables, through semantic reconstruction of that raw data, to producing
-      a custom tick containing everything relevant for AI training.
+      Artemis-MCC is a reinforcement-learning framework for Halo Reach (MCC).
+      The game has no bot or modding API, so Artemis builds one through
+      reverse engineering: an injected DLL reads the engine state every tick,
+      publishes it as a structured snapshot, controls game speed, and lets AI
+      agents make decisions and interact with the game the way a human player
+      would. In-game bots are connected to a Python PPO agent through shared
+      memory: a single AI controlling two agents has already learned to
+      capture the flag on a small map over thousands of rounds; next, it
+      gets "eyes". Built with an AI-assisted workflow
+      where I lead architecture, priorities, code review and in-game testing.
+      [Watch Episode 01: I trained an AI to capture the flag](https://youtu.be/u0o5b3qeId0)
     tags:
       - C++23
+      - Python
       - Reverse Engineering
+      - Reinforcement Learning
+      - AI-assisted development
   - name: AutoTheater-MCC 
     logo:
     role: Author
     timeline: "Oct 2025 - Apr 2026"
     repo: https://github.com/JulianAbaroa/AutoTheater-MCC
     summary: >
-      AutoTheater-MCC automates camera direction in Halo Reach (MCC)'s Theater
-      mode, aiming to always show the most interesting action happening at any
-      given moment during a match replay. It also includes a replay file manager
+      AutoTheater-MCC automates spectating in Halo Reach (MCC)'s Theater mode.
+      It records the game events of a replay in a first pass, then follows the
+      most interesting action by switching the spectated player, using the same
+      Theater controls a human would. It also includes a replay file manager
       for saving and loading replays across all Halo: The Master Chief Collection
       titles, plus a built-in recording system using FFmpeg.
+      [Watch the demo](https://www.youtube.com/watch?v=RSdEumTJ3-g)
     tags:
       - C++23
       - Reverse Engineering
+      - FFmpeg
       
